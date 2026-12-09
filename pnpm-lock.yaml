@@ -15,11 +15,11 @@ importers:
         specifier: ^1.9.3
         version: 1.9.3
       bedrock-protocol:
-        specifier: ^3.60.1
-        version: 3.60.1
+        specifier: ^3.61.0
+        version: 3.61.0
       minecraft-data:
-        specifier: ^3.117.0
-        version: 3.117.0
+        specifier: ^3.119.0
+        version: 3.119.0
       mineflayer-crafting-util:
         specifier: ^0.5.0
         version: 0.5.0(typescript@4.9.5)
@@ -221,8 +221,8 @@ packages:
   base64-js@1.5.1:
     resolution: {integrity: sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==}
 
-  bedrock-protocol@3.60.1:
-    resolution: {integrity: sha512-DrnOT53w0rdMHSF5y0zXhgN5cTmb3IvpmkiRjTMXIONzz9NklpJ3gbhVJxigORfVTelB/v+ikqi1sGVcAPCfCA==}
+  bedrock-protocol@3.61.0:
+    resolution: {integrity: sha512-w+L+uOZa4Q+FcaABK/Hd5EzDHsM/BEdPIJj3Ns69eN0Wi1mGO0gFKluEXSXP5Ap8VMqFtmls7AWyIlmMKKj/4g==}
     engines: {node: '>=24'}
 
   big-integer@1.6.52:
@@ -639,8 +639,8 @@ packages:
   memory-stream@0.0.3:
     resolution: {integrity: sha512-q0D3m846qY6ZkIt+19ZemU5vH56lpOZZwoJc3AICARKh/menBuayQUjAGPrqtHQQMUYERSdOrej92J9kz7LgYA==}
 
-  minecraft-data@3.117.0:
-    resolution: {integrity: sha512-glKv0EEmVwKvJwdNAKAal2P7gi/nijU9rEMp8gJmqYYRVswS6hA0q9566lcGHH07Ocmpqw5bMRbARC25pR13gA==}
+  minecraft-data@3.119.0:
+    resolution: {integrity: sha512-RElo0o2RooEzpeQO+QEHzTmHVTgOdbbomGQYBmWIaU1pupEmAItQb+LpJyL2EDXmpKicOU4swtBVzwIWae5l5g==}
 
   minecraft-folder-path@1.2.0:
     resolution: {integrity: sha512-qaUSbKWoOsH9brn0JQuBhxNAzTDMwrOXorwuRxdJKKKDYvZhtml+6GVCUrY5HRiEsieBEjCUnhVpDuQiKsiFaw==}
@@ -1351,13 +1351,13 @@ snapshots:
 
   base64-js@1.5.1: {}
 
-  bedrock-protocol@3.60.1:
+  bedrock-protocol@3.61.0:
     dependencies:
       debug: 4.4.3(supports-color@8.1.1)
       json-bigint: 1.0.0
       jsonwebtoken: 9.0.3
       jsp-raknet: 2.2.0
-      minecraft-data: 3.117.0
+      minecraft-data: 3.119.0
       minecraft-folder-path: 1.2.0
       nethernet: 1.1.2
       prismarine-auth: 3.1.1
@@ -1770,7 +1770,7 @@ snapshots:
     dependencies:
       readable-stream: 1.0.34
 
-  minecraft-data@3.117.0: {}
+  minecraft-data@3.119.0: {}
 
   minecraft-folder-path@1.2.0: {}
 
@@ -1780,7 +1780,7 @@ snapshots:
 
   mineflayer-pathfinder@2.4.5:
     dependencies:
-      minecraft-data: 3.117.0
+      minecraft-data: 3.119.0
       prismarine-block: 1.23.0
       prismarine-entity: 2.6.0
       prismarine-item: 1.18.0
@@ -1927,7 +1927,7 @@ snapshots:
 
   prismarine-block@1.23.0:
     dependencies:
-      minecraft-data: 3.117.0
+      minecraft-data: 3.119.0
       prismarine-biome: 1.4.0(prismarine-registry@1.12.0)
       prismarine-chat: 1.13.0
       prismarine-item: 1.18.0
@@ -1978,7 +1978,7 @@ snapshots:
 
   prismarine-physics@1.11.0:
     dependencies:
-      minecraft-data: 3.117.0
+      minecraft-data: 3.119.0
       prismarine-nbt: 2.8.0
       vec3: 0.1.10
 
@@ -1992,12 +1992,12 @@ snapshots:
 
   prismarine-recipe@https://codeload.github.com/GenerelSchwerz/prismarine-recipe/tar.gz/e1de58ae7cf713730592b766831a87e0604ad51c(prismarine-registry@1.12.0):
     dependencies:
-      minecraft-data: 3.117.0
+      minecraft-data: 3.119.0
       prismarine-registry: 1.12.0
 
   prismarine-registry@1.12.0:
     dependencies:
-      minecraft-data: 3.117.0
+      minecraft-data: 3.119.0
       prismarine-block: 1.23.0
       prismarine-nbt: 2.8.0
     transitivePeerDependencies:
